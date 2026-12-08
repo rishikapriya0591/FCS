@@ -1,0 +1,14 @@
+Practical 10
+Name: Rishika Priya
+Roll No: 2610990591
+Group: G9
+Subject: Fundamentals of Computer Science (26CSE0107)
+
+Aim:
+Understand cloud service models (IaaS, PaaS, SaaS) and perform a simple cloud activity.
+
+Details:
+IaaS: create a Compute Engine VM and connect by SSH. PaaS: Google App Engine deploys apps without managing servers. SaaS: Google Docs is ready-to-use online software.
+
+Files:
+Practical_10.sh (commands for the cloud VM)
