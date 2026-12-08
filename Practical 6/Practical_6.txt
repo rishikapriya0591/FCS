@@ -1,0 +1,14 @@
+Practical 6
+Name: Rishika Priya
+Roll No: 2610990591
+Group: G9
+Subject: Fundamentals of Computer Science (26CSE0107)
+
+Aim:
+Linux memory management: free, vmstat, memory allocation (malloc, sbrk); analyse how processes allocate and use memory.
+
+Details:
+sbrk() moves the program break. malloc() typically uses brk for small and mmap for large requests. Physical pages are allocated when first touched.
+
+Files:
+Practical_6.c (sbrk), Practical_6_malloc.c, Practical_6_paging.c, Practical_6.sh
