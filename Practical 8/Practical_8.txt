@@ -1,0 +1,14 @@
+Practical 8
+Name: Rishika Priya
+Roll No: 2610990591
+Group: G9
+Subject: Fundamentals of Computer Science (26CSE0107)
+
+Aim:
+Basic command-line operations for file management, directory navigation, file viewing and command help.
+
+Details:
+Practised creating, copying, moving, viewing and removing files, and using whatis, --help and man.
+
+Files:
+Practical_8.sh
