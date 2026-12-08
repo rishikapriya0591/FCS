@@ -1,0 +1,14 @@
+Practical 4
+Name: Rishika Priya
+Roll No: 2610990591
+Group: G9
+Subject: Fundamentals of Computer Science (26CSE0107)
+
+Aim:
+Execute basic and user status commands: su, sudo, man, help, history, who, whoami, id, uname, uptime, free, tty, cal, date, hostname, reboot, clear and their options.
+
+Details:
+Commands for user identity, privilege escalation, system information, help and terminal control. su and reboot are commented out.
+
+Files:
+Practical_4.sh
