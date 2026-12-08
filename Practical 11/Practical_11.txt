@@ -1,0 +1,14 @@
+Practical 11
+Name: Rishika Priya
+Roll No: 2610990591
+Group: G9
+Subject: Fundamentals of Computer Science (26CSE0107)
+
+Aim:
+Create and configure a cloud-based virtual machine and perform basic Linux operations.
+
+Details:
+VM cloud-lab-vm with Ubuntu on Google Cloud Compute Engine, default network, accessed through browser SSH.
+
+Files:
+Practical_11.sh
