@@ -1,0 +1,14 @@
+Practical 12
+Name: Rishika Priya
+Roll No: 2610990591
+Group: G9
+Subject: Fundamentals of Computer Science (26CSE0107)
+
+Aim:
+Understand virtualization by creating and using a virtual machine.
+
+Details:
+Oracle VirtualBox VM Ubuntu-Lab, 2 GB RAM, 20 GB dynamically allocated VDI disk, Ubuntu guest.
+
+Files:
+Practical_12.sh
