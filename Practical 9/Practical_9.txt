@@ -1,0 +1,14 @@
+Practical 9
+Name: Rishika Priya
+Roll No: 2610990591
+Group: G9
+Subject: Fundamentals of Computer Science (26CSE0107)
+
+Aim:
+Create and manage a GitHub repository and synchronise local and remote repositories using basic Git commands.
+
+Details:
+Linked a local repository to GitHub, pushed, cloned and pulled changes.
+
+Files:
+Practical_9.sh
