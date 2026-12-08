@@ -1,0 +1,15 @@
+Practical 5
+Name: Rishika Priya
+Roll No: 2610990591
+Group: G9
+Subject: Fundamentals of Computer Science (26CSE0107)
+
+Aim:
+Create and manage processes using fork(), exec() and wait(); study parent-child relationships and process lifecycle.
+
+Details:
+fork() creates a child, exec() replaces its program image, wait() makes the parent wait and read the exit status.
+
+Files:
+Practical_5.c (fork), Practical_5_exec.c, Practical_5_wait.c
+Compile: gcc -Wall Practical_5.c -o p5
