@@ -1,0 +1,14 @@
+Practical 3
+Name: Rishika Priya
+Roll No: 2610990591
+Group: G9
+Subject: Fundamentals of Computer Science (26CSE0107)
+
+Aim:
+Execute directory-oriented commands: cd, pwd, mkdir, rmdir and their options.
+
+Details:
+pwd -L/-P show logical and physical paths. mkdir -p creates nested directories, -m sets permissions. rmdir removes only empty directories.
+
+Files:
+Practical_3.sh
