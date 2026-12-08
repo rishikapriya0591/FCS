@@ -1,0 +1,14 @@
+Practical 2
+Name: Rishika Priya
+Roll No: 2610990591
+Group: G9
+Subject: Fundamentals of Computer Science (26CSE0107)
+
+Aim:
+Basic Linux commands: navigation (ls, cd), file manipulation (cp, mv, rm), viewing (cat, less), whereis, whatis and their options.
+
+Details:
+Created a workspace, copied and renamed files, viewed contents, looked up commands and removed the workspace interactively.
+
+Files:
+Practical_2.sh
