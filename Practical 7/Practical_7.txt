@@ -1,0 +1,14 @@
+Practical 7
+Name: Rishika Priya
+Roll No: 2610990591
+Group: G9
+Subject: Fundamentals of Computer Science (26CSE0107)
+
+Aim:
+Understand version control and perform Git operations: repository creation, staging, committing and viewing history.
+
+Details:
+Initialised a repository, staged and committed files, reviewed differences and history. Replace the name and email placeholders before running.
+
+Files:
+Practical_7.sh
