@@ -1,0 +1,14 @@
+Practical 13
+Name: Rishika Priya
+Roll No: 2610990591
+Group: G9
+Subject: Fundamentals of Computer Science (26CSE0107)
+
+Aim:
+Analyse system performance: CPU, memory, disk activity and running processes using top, htop, vmstat, iostat and free.
+
+Details:
+top/htop show processes, vmstat shows system activity, iostat shows disk I/O, free shows RAM and swap.
+
+Files:
+Practical_13.sh
