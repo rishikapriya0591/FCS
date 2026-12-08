@@ -1,0 +1,16 @@
+Practical 1
+Name: Rishika Priya
+Roll No: 2610990591
+Group: G9
+Subject: Fundamentals of Computer Science (26CSE0107)
+
+Aim:
+Installation, configuration and customisation of Linux; introduction to GCC (compilation and execution); time stamping; automating execution using a makefile.
+
+Details:
+Ubuntu was set up in Oracle VirtualBox. GCC was installed with build-essential. File timestamps were viewed with stat and changed with touch. A multi-file program was built with make.
+
+Files:
+Practical_1.c: Hello program (gcc Practical_1.c && ./a.out)
+Practical_1.sh: installation and timestamp commands
+makefile_demo/: run make, then ./test.exe
